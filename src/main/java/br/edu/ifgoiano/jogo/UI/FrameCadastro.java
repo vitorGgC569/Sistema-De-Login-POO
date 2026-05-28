@@ -2,5 +2,5 @@ package main.java.br.edu.ifgoiano.jogo.UI;
 
 import javax.swing.*;
 
-public class FrameLogin extends JFrame {
+public class FrameCadastro extends JFrame {
 }
